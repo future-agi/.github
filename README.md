@@ -8,7 +8,7 @@ Evaluations · Tracing · Simulations · Guardrails · Gateway · Optimization �
 
 [![Website](https://img.shields.io/badge/futureagi.com-000?style=flat-square)](https://futureagi.com)
 [![Docs](https://img.shields.io/badge/docs-blue?style=flat-square)](https://docs.futureagi.com)
-[![Discord](https://img.shields.io/badge/discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UjZ2gRT5p)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/n2tCUKBkAw)
 [![Twitter](https://img.shields.io/twitter/follow/FutureAGI_?style=social)](https://x.com/FutureAGI_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-follow-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/company/futureagi)
 
@@ -30,17 +30,17 @@ The result: agents that don't just get monitored — they self-improve.
 
 ## 🧰 Open-source SDKs
 
-Every SDK is independently usable and Apache/MIT-licensed. Drop any one into your stack.
+Every SDK is independently usable and Apache-2.0 licensed. Drop any one into your stack.
 
 | Repo | Install | Purpose |
 |---|---|---|
-| [**future-agi**](https://github.com/future-agi/future-agi) | `docker compose up -d` | Main monorepo — self-hostable full platform |
+| [**future-agi**](https://github.com/future-agi/future-agi) | `./bin/install` | Main monorepo — self-hostable full platform |
 | [**traceAI**](https://github.com/future-agi/traceAI) | `pip install fi-instrumentation-otel` | Zero-config OTel tracing for 50+ AI frameworks |
-| [**ai-evaluation**](https://github.com/future-agi/ai-evaluation) | `pip install ai-evaluation` | 50+ evaluation metrics + guardrail scanners |
-| [**agent-opt**](https://github.com/future-agi/agent-opt) | `pip install agent-opt` | 6 prompt-optimization algorithms (GEPA, PromptWizard…) |
-| [**simulate-sdk**](https://github.com/future-agi/simulate-sdk) | `pip install agent-simulate` | Voice-agent simulation via LiveKit + Silero VAD |
-| [**agentcc**](https://github.com/future-agi/agent-command-center-sdk) | `pip install agentcc` | Gateway client — 100+ LLM providers, OpenAI-compatible |
-| [**futureagi-sdk**](https://github.com/future-agi/futureagi-sdk) | `pip install futureagi` | Platform SDK — datasets, prompts, KB, experiments |
+| [**agent-learning-kit**](https://github.com/future-agi/agent-learning-kit) | `pip install agent-learning-kit` | Unified evaluations, guardrails, simulation, and prompt optimization |
+| [**omega**](https://github.com/future-agi/omega) | `npm install @future-agi/omega-core` | Agent runtime, orchestration, memory, sandboxes, and CLI |
+| [**futureagi-sdk**](https://github.com/future-agi/futureagi-sdk) | `pip install futureagi` / `npm i @future-agi/sdk` | Platform SDK — datasets, prompts, KB, experiments, sandboxes |
+| [**docs**](https://github.com/future-agi/docs) | [docs.futureagi.com](https://docs.futureagi.com) | Documentation source for Future AGI and Omega |
+| [**cookbooks**](https://github.com/future-agi/cookbooks) | `git clone https://github.com/future-agi/cookbooks.git` | End-to-end recipes and notebooks |
 
 ---
 
@@ -52,7 +52,7 @@ Truly autonomous AI won't come from bigger models. It'll come from infrastructur
 
 ## 🌍 Community
 
-- 💬 [**Discord**](https://discord.gg/UjZ2gRT5p) — real-time help from the team and community
+- 💬 [**Discord**](https://discord.gg/n2tCUKBkAw) — real-time help from the team and community
 - 🗨️ [**GitHub Discussions**](https://github.com/orgs/future-agi/discussions) — ideas, roadmap input, questions
 - 📝 [**Blog**](https://futureagi.com/blog) — engineering + research posts
 - 📺 [**YouTube**](https://www.youtube.com/@Future_AGI) — walkthroughs and demos
