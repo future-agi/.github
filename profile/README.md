@@ -41,12 +41,13 @@ Most AI agents fail in production, and teams end up stitching together evals, ob
 
 | Repo | Install | Purpose |
 |---|---|---|
-| [**future-agi**](https://github.com/future-agi/future-agi) | `docker compose up -d` | Main monorepo, full self-hostable platform |
+| [**future-agi**](https://github.com/future-agi/future-agi) | `./bin/install` | Main monorepo — self-hostable full platform |
 | [**traceAI**](https://github.com/future-agi/traceAI) | `pip install fi-instrumentation-otel` | Zero-config OTel tracing for 50+ AI frameworks |
-| [**ai-evaluation**](https://github.com/future-agi/ai-evaluation) | `pip install ai-evaluation` | 50+ evaluation metrics + guardrail scanners |
-| [**agent-opt**](https://github.com/future-agi/agent-opt) | `pip install agent-opt` | 6 prompt-optimization algorithms |
-| [**simulate-sdk**](https://github.com/future-agi/simulate-sdk) | `pip install agent-simulate` | Voice-agent simulation (LiveKit + Silero VAD) |
-| [**agentcc**](https://github.com/future-agi/agent-command-center-sdk) | `pip install agentcc` | Gateway client, 100+ LLM providers |
+| [**agent-learning-kit**](https://github.com/future-agi/agent-learning-kit) | `pip install agent-learning-kit` | Unified evaluations, guardrails, simulation, and prompt optimization |
+| [**omega**](https://github.com/future-agi/omega) | `npm install @future-agi/omega-core` | Agent runtime, orchestration, memory, sandboxes, and CLI |
+| [**futureagi-sdk**](https://github.com/future-agi/futureagi-sdk) | `pip install futureagi` / `npm i @future-agi/sdk` | Platform SDK — datasets, prompts, KB, experiments, sandboxes |
+| [**docs**](https://github.com/future-agi/docs) | [docs.futureagi.com](https://docs.futureagi.com) | Documentation source for Future AGI and Omega |
+| [**cookbooks**](https://github.com/future-agi/cookbooks) | `git clone https://github.com/future-agi/cookbooks.git` | End-to-end recipes and notebooks |
 
 <sub>See [all repos →](https://github.com/orgs/future-agi/repositories)</sub>
 
