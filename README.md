@@ -8,7 +8,7 @@ Evaluations · Tracing · Simulations · Guardrails · Gateway · Optimization �
 
 [![Website](https://img.shields.io/badge/futureagi.com-000?style=flat-square)](https://futureagi.com)
 [![Docs](https://img.shields.io/badge/docs-blue?style=flat-square)](https://docs.futureagi.com)
-[![Discord](https://img.shields.io/badge/discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/UjZ2gRT5p)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/n2tCUKBkAw)
 [![Twitter](https://img.shields.io/twitter/follow/FutureAGI_?style=social)](https://x.com/FutureAGI_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-follow-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/company/futureagi)
 
@@ -52,7 +52,7 @@ Truly autonomous AI won't come from bigger models. It'll come from infrastructur
 
 ## 🌍 Community
 
-- 💬 [**Discord**](https://discord.gg/UjZ2gRT5p) — real-time help from the team and community
+- 💬 [**Discord**](https://discord.com/invite/n2tCUKBkAw) — real-time help from the team and community
 - 🗨️ [**GitHub Discussions**](https://github.com/orgs/future-agi/discussions) — ideas, roadmap input, questions
 - 📝 [**Blog**](https://futureagi.com/blog) — engineering + research posts
 - 📺 [**YouTube**](https://www.youtube.com/@Future_AGI) — walkthroughs and demos
